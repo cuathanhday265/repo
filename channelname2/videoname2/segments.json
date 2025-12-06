@@ -1,0 +1,22 @@
+[
+  {
+    "file": "part_000.mp4",
+    "start": 0,
+    "duration": 10.030
+  },
+  {
+    "file": "part_001.mp4",
+    "start": 10.030,
+    "duration": 20.050
+  },
+  {
+    "file": "part_002.mp4",
+    "start": 20.050,
+    "duration": 30.020
+  },
+  {
+    "file": "part_003.mp4",
+    "start": 30.020,
+    "duration": 40.130
+  }
+]

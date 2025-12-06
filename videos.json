@@ -1,0 +1,30 @@
+[
+  {
+    "id": "6339294428074607208",
+    "title": "Video 6339294428074607208",
+    "duration": 40.130,
+    "channel": "channelname",
+    "segments_url": "https://raw.githubusercontent.com/cuathanhday265/repo/main/channelname/videoname/segments.json"
+  },
+  {
+    "id": "6339294428074607209",
+    "title": "Video 6339294428074607209",
+    "duration": 40.130,
+    "channel": "channelname",
+    "segments_url": "https://raw.githubusercontent.com/cuathanhday265/repo/main/channelname/videoname2/segments.json"
+  },
+  {
+    "id": "6339294428074607210",
+    "title": "Video 6339294428074607210",
+    "duration": 40.130,
+    "channel": "channelname2",
+    "segments_url": "https://raw.githubusercontent.com/cuathanhday265/repo/main/channelname2/videoname/segments.json"
+  },
+  {
+    "id": "6339294428074607211",
+    "title": "Video 6339294428074607211",
+    "duration": 40.130,
+    "channel": "channelname2",
+    "segments_url": "https://raw.githubusercontent.com/cuathanhday265/repo/main/channelname2/videoname2/segments.json"
+  }
+]
